@@ -855,6 +855,17 @@ msgid "Font awesome icon e.g. fa-tasks"
 msgstr ""
 
 #. module: ssi_voucher_bank_cash
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_bank_payment__note
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_bank_receipt__note
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_cash_payment__note
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_cash_receipt__note
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_mixin_bank_voucher__note
+msgid ""
+"Free-form note attached to the document, used for any additional remarks or "
+"information related to the transaction."
+msgstr ""
+
+#. module: ssi_voucher_bank_cash
 #: model:ir.model.fields,field_description:ssi_voucher_bank_cash.field_account_bank_payment__id
 #: model:ir.model.fields,field_description:ssi_voucher_bank_cash.field_account_bank_payment_line__id
 #: model:ir.model.fields,field_description:ssi_voucher_bank_cash.field_account_bank_payment_line_summary__id
@@ -1174,6 +1185,20 @@ msgstr ""
 #: model:ir.model.fields,field_description:ssi_voucher_bank_cash.field_account_cash_receipt_line_summary__partner_id
 #: model:ir.model.fields,field_description:ssi_voucher_bank_cash.field_mixin_bank_voucher__partner_id
 msgid "Partner"
+msgstr ""
+
+#. module: ssi_voucher_bank_cash
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_bank_payment__company_partner_id
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_bank_receipt__company_partner_id
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_cash_payment__company_partner_id
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_cash_receipt__company_partner_id
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_mixin_bank_voucher__company_partner_id
+msgid ""
+"Partner (res.partner) linked to the document's company\n"
+"\n"
+"* Automatically follows 'company_id.partner_id'.\n"
+"* Used for reporting/printing documents that require the company-level\n"
+"  partner instead of the responsible user's partner."
 msgstr ""
 
 #. module: ssi_voucher_bank_cash
@@ -1583,6 +1608,20 @@ msgstr ""
 #: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_cash_receipt__website_message_ids
 #: model:ir.model.fields,help:ssi_voucher_bank_cash.field_mixin_bank_voucher__website_message_ids
 msgid "Website communication history"
+msgstr ""
+
+#. module: ssi_voucher_bank_cash
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_bank_payment__state
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_bank_receipt__state
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_cash_payment__state
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_account_cash_receipt__state
+#: model:ir.model.fields,help:ssi_voucher_bank_cash.field_mixin_bank_voucher__state
+msgid ""
+"Workflow status of the document\n"
+"\n"
+"* 'draft' is the only base state provided by this mixin.\n"
+"* Other states (e.g. confirmed, done, cancel) are added by derivative mixin\n"
+"  modules (such as confirm/done/cancel mixins) via 'selection_add'."
 msgstr ""
 
 #. module: ssi_voucher_bank_cash
